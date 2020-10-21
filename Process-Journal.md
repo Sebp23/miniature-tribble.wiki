@@ -16,7 +16,10 @@ Here is a link to a short video that showcases the map in its greybox form, for 
 
 # Octoboer 21st, 2020 @ 12:43 PM; Playtesting.
 The map has now been playtested in a 4 player deathmatch game. The responses that came back were quite clear about wanting this map to lean towards rocket jumping. I am now adding rocket launchers and plenty of rocket ammo for the players to enjoy. This map will work to be more of an explosive sandbox where players can use their rockets to jump around and destroy other players. The spawn cover will also be opened slightly, as some players felt that the cover by spawn made it difficult to quickly jump into the fast-paced flow of the map.
-Here is the data for the playtests.
+
+The form asked lots of questions, ranging from which areas players liked best to least, as well as questions about pickups, cover usefulness, and difficulty of finding other players.
+
+Here is the data for the playtests:
 ![Playtest 1-1](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest1.png)
 ![Playtest 1-2](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest2.png)
 ![Playtest 1-3](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest3.png)
