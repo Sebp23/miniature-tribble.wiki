@@ -28,3 +28,8 @@ Here is the data for the playtests:
 ![Playtest 1-1](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest1.png)
 ![Playtest 1-2](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest2.png)
 ![Playtest 1-3](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest3.png)
+
+# October 21st, 2020 @ 1:40 PM; Post Playtest Additions.
+One of the takeaways listed above was to make the spawn cover slightly more open so that the flow of the map is not slowed down. This was done in a subtle way by opening up the side cover a bit more, allowing more room for the player to escape spawn, while still keeping spawn safe.
+![Spawn Cover Before](https://github.com/Sebp23/miniature-tribble/blob/main/Spawn%20Cover%20Before_LI.jpg)
+![Spawn Cover After](https://github.com/Sebp23/miniature-tribble/blob/main/Spawn%20Cover%20After_LI.jpg)
