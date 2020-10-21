@@ -19,6 +19,11 @@ The map has now been playtested in a 4 player deathmatch game. The responses tha
 
 The form asked lots of questions, ranging from which areas players liked best to least, as well as questions about pickups, cover usefulness, and difficulty of finding other players.
 
+My key takeaways are, as mentioned above:
+* Add rockets for the sake of rocket jumping
+* Make spawn cover slightly more open
+* Add smaller platforms for the sake of rocket jumping
+
 Here is the data for the playtests:
 ![Playtest 1-1](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest1.png)
 ![Playtest 1-2](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest2.png)
