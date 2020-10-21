@@ -33,3 +33,12 @@ Here is the data for the playtests:
 One of the takeaways listed above was to make the spawn cover slightly more open so that the flow of the map is not slowed down. This was done in a subtle way by opening up the side cover a bit more, allowing more room for the player to escape spawn, while still keeping spawn safe.
 ![Spawn Cover Before](https://github.com/Sebp23/miniature-tribble/blob/main/Spawn%20Cover%20Before_LI.jpg)
 ![Spawn Cover After](https://github.com/Sebp23/miniature-tribble/blob/main/Spawn%20Cover%20After_LI.jpg)
+
+# October 21st, 2020 @ 1:47 PM; Architecural Details.
+In order to bring some "life" to the map while also completing one of the takeaways from the playtesting surveys (platforms), I have added certain spikes to the structure underneath the bridge. These spikes are accessible by players who are rocket-jumping and might add some fun and balanced platforming to the map. 
+
+Here are some images before the addition of the details and after, as well as some close-ups of the structure's spikes.
+![Before Details](https://github.com/Sebp23/miniature-tribble/blob/main/Before%20Architecture.png)
+![After Details](https://github.com/Sebp23/miniature-tribble/blob/main/After%20Architecture.png)
+![Spikes 1](https://github.com/Sebp23/miniature-tribble/blob/main/Spiked%20Vault%20Platforms%201.png)
+![Spikes 2](https://github.com/Sebp23/miniature-tribble/blob/main/Spiked%20Vault%20Platforms%202.png)
