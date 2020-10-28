@@ -58,3 +58,6 @@ Today I finished texturing the map. Below are images of the same object, one in 
 Here are the images:
 ![Texture Example in Trenchbroom](https://github.com/Sebp23/miniature-tribble/blob/main/Images/texture%20example%20trench.png)
 ![Texture Example in Game](https://github.com/Sebp23/miniature-tribble/blob/main/Images/texture%20example%20game.png)
+
+#October 28th, 2020 @ 5:40 PM; Showcase.
+![Here is a video showcasing the map](https://youtu.be/gHChEGvU7Mw)
