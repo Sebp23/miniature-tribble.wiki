@@ -12,7 +12,7 @@ The greybox of the map is complete! I learned quite a lot about Trenchbroom (the
 
 # October 14th, 2020 @ 6:58 PM; The Greybox Showcase.
 Here is a link to a short video that showcases the map in its greybox form, for anyone who's interested!
-_**[Greybox Showcase](https://youtu.be/CTY3QOQ4XE0)**_
+[![Greybox Showcase](https://github.com/Sebp23/miniature-tribble/blob/main/Images/GreyboxShowcaseThumbnail.png)](https://youtu.be/CTY3QOQ4XE0)
 
 # Octoboer 21st, 2020 @ 12:43 PM; Playtesting.
 The map has now been playtested in a 4 player deathmatch game. The responses that came back were quite clear about wanting this map to lean towards rocket jumping. I am now adding rocket launchers and plenty of rocket ammo for the players to enjoy. This map will work to be more of an explosive sandbox where players can use their rockets to jump around and destroy other players. The spawn cover will also be opened slightly, as some players felt that the cover by spawn made it difficult to quickly jump into the fast-paced flow of the map.
@@ -60,4 +60,4 @@ Here are the images:
 ![Texture Example in Game](https://github.com/Sebp23/miniature-tribble/blob/main/Images/texture%20example%20game.png)
 
 # October 28th, 2020 @ 5:40 PM; Showcase.
-_**[Here is a video showcasing the map](https://youtu.be/gHChEGvU7Mw)**_
+[![Showcase](https://github.com/Sebp23/miniature-tribble/blob/main/Images/MainShowcaseThumbnail.png)](https://youtu.be/gHChEGvU7Mw)
