@@ -8,7 +8,7 @@ The top-down view of the map has been created: [Link to Wiki displaying a top-do
 
 # October 14th, 2020 @ 6:51 PM; The Greybox.
 The greybox of the map is complete! I learned quite a lot about Trenchbroom (the tool used for this Quake map creation) while working on this map. Tutorials are one thing, but I've found that the best way to learn is to get your hands dirty and experiment! There were certainly some interesting challenges that arose, such as making sure that the symmetrical spawn points were not too easy to camp. While I received feedback saying that I should increase the number of spawn points to make sure camping wasn't too possible, I decided that ultimately, due to the size of the map, the number of spawn locations should be limited. Secondly, I think that the size of the map dramatically increases the pace (especially since it's a free for all deathmatch), and if someone were to try to spawn camp, they would quickly get shot by someone else. However, I did add cover between the spawn points, just to add an extra layer of protection for those trying to leave their spawn area. All in all, everything went smoothly. Pictured below is a screenshot of the greybox map from the Trenchbroom application.
-![Top Down view of Miniature Tribble map (thumbnail)](https://github.com/Sebp23/miniature-tribble/blob/main/Trenchbroom%20Greybox.png)
+![Top Down view of Miniature Tribble map (thumbnail)](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Trenchbroom%20Greybox.png)
 
 # October 14th, 2020 @ 6:58 PM; The Greybox Showcase.
 Here is a link to a short video that showcases the map in its greybox form, for anyone who's interested!
