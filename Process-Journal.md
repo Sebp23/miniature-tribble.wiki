@@ -4,7 +4,7 @@ I came into this project not entirely knowing what I would want to do. I hadn't 
 # October 7th, 2020 @ 6:50 PM; The Top-Down View.
 The top-down view of the map has been created: [Link to Wiki displaying a top-down view of map](https://github.com/Sebp23/miniature-tribble/wiki/2D-Top-Down-Map)
 
-![Top Down view of Miniature Tribble map (thumbnail)](https://github.com/Sebp23/miniature-tribble/blob/main/Miniature%20Tribble%20Top%20Down%20Thumbnail.png)
+![Top Down view of Miniature Tribble map (thumbnail)](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Miniature%20Tribble%20Top%20Down%20Thumbnail.png)
 
 # October 14th, 2020 @ 6:51 PM; The Greybox.
 The greybox of the map is complete! I learned quite a lot about Trenchbroom (the tool used for this Quake map creation) while working on this map. Tutorials are one thing, but I've found that the best way to learn is to get your hands dirty and experiment! There were certainly some interesting challenges that arose, such as making sure that the symmetrical spawn points were not too easy to camp. While I received feedback saying that I should increase the number of spawn points to make sure camping wasn't too possible, I decided that ultimately, due to the size of the map, the number of spawn locations should be limited. Secondly, I think that the size of the map dramatically increases the pace (especially since it's a free for all deathmatch), and if someone were to try to spawn camp, they would quickly get shot by someone else. However, I did add cover between the spawn points, just to add an extra layer of protection for those trying to leave their spawn area. All in all, everything went smoothly. Pictured below is a screenshot of the greybox map from the Trenchbroom application.
@@ -25,20 +25,29 @@ My key takeaways are, as mentioned above:
 * Add smaller platforms for the sake of rocket jumping
 
 Here is the data for the playtests:
-![Playtest 1-1](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest1.png)
-![Playtest 1-2](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest2.png)
-![Playtest 1-3](https://github.com/Sebp23/miniature-tribble/blob/main/Playtest3.png)
+![Playtest 1-1](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest1.png)
+![Playtest 1-2](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2.png)
+![Playtest 1-3](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest3.png)
 
 # October 21st, 2020 @ 1:40 PM; Post Playtest Additions.
 One of the takeaways listed above was to make the spawn cover slightly more open so that the flow of the map is not slowed down. This was done in a subtle way by opening up the side cover a bit more, allowing more room for the player to escape spawn, while still keeping spawn safe.
-![Spawn Cover Before](https://github.com/Sebp23/miniature-tribble/blob/main/Spawn%20Cover%20Before_LI.jpg)
-![Spawn Cover After](https://github.com/Sebp23/miniature-tribble/blob/main/Spawn%20Cover%20After_LI.jpg)
+![Spawn Cover Before](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Spawn%20Cover%20Before_LI.jpg)
+![Spawn Cover After](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Spawn%20Cover%20After_LI.jpg)
 
 # October 21st, 2020 @ 1:47 PM; Architecural Details.
 In order to bring some "life" to the map while also completing one of the takeaways from the playtesting surveys (platforms), I have added certain spikes to the structure underneath the bridge. These spikes are accessible by players who are rocket-jumping and might add some fun and balanced platforming to the map. 
 
 Here are some images before the addition of the details and after, as well as some close-ups of the structure's spikes.
-![Before Details](https://github.com/Sebp23/miniature-tribble/blob/main/Before%20Architecture.png)
-![After Details](https://github.com/Sebp23/miniature-tribble/blob/main/After%20Architecture.png)
-![Spikes 1](https://github.com/Sebp23/miniature-tribble/blob/main/Spiked%20Vault%20Platforms%201.png)
-![Spikes 2](https://github.com/Sebp23/miniature-tribble/blob/main/Spiked%20Vault%20Platforms%202.png)
+![Before Details](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Before%20Architecture.png)
+![After Details](https://github.com/Sebp23/miniature-tribble/blob/main/Images/After%20Architecture.png)
+![Spikes 1](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Spiked%20Vault%20Platforms%201.png)
+![Spikes 2](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Spiked%20Vault%20Platforms%202.png)
+
+# October 28th, 2020 @ 4:41 PM; Player Feedback After Second Playtest.
+The main theme of the feedback is making the map slightly smaller, in order to make it easier to find players and navigate. The data also shows that the addition of the spike platforms was unnecessary, as in this playtest, most people did not make use of rocket-jumping. However, the rockets will remain because people still had fun using them. Another piece of feedback was changing the gun in the vault to a more desirable weapon, so the grenade launcher has now been replaced by the lightning gun. The problem of navigating the map has been solved with texturing. Each cover area has a different texture, which will help players identify where they are in the map.
+
+The data from the mentioned playtest:
+![Playtest 2-1](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-1.png)
+![Playtest 2-2](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-2.png)
+![Playtest 2-3](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-3.png)
+![Playtest 2-4](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-4.png)
