@@ -60,4 +60,4 @@ Here are the images:
 ![Texture Example in Game](https://github.com/Sebp23/miniature-tribble/blob/main/Images/texture%20example%20game.png)
 
 # October 28th, 2020 @ 5:40 PM; Showcase.
-*[Here is a video showcasing the map](https://youtu.be/gHChEGvU7Mw)*
+_**[Here is a video showcasing the map](https://youtu.be/gHChEGvU7Mw)**_
