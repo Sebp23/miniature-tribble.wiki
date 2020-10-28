@@ -52,12 +52,12 @@ The data from the mentioned playtest:
 ![Playtest 2-3](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-3.png)
 ![Playtest 2-4](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-4.png)
 
-#October 28th, 2020 @4:49 PM; Texturing and Lighting.
+# October 28th, 2020 @4:49 PM; Texturing and Lighting.
 Today I finished texturing the map. Below are images of the same object, one in Trenchbroom and the other in-game so you can see how it actually looks when compiled. I wanted to create a dark-themed map, sort of like a spooky vault. I also didn't like the idea of light sources that were invisible, so all lighting is comprised of torches to help keep the map immersive. It makes the map dark, but players should still be able to see the map and each other clearly enough so that it does not impede on gameplay.
 
 Here are the images:
 ![Texture Example in Trenchbroom](https://github.com/Sebp23/miniature-tribble/blob/main/Images/texture%20example%20trench.png)
 ![Texture Example in Game](https://github.com/Sebp23/miniature-tribble/blob/main/Images/texture%20example%20game.png)
 
-#October 28th, 2020 @ 5:40 PM; Showcase.
-![Here is a video showcasing the map](https://youtu.be/gHChEGvU7Mw)
+# October 28th, 2020 @ 5:40 PM; Showcase.
+*[Here is a video showcasing the map](https://youtu.be/gHChEGvU7Mw)*
