@@ -24,10 +24,8 @@ My key takeaways are, as mentioned above:
 * Make spawn cover slightly more open
 * Add smaller platforms for the sake of rocket jumping
 
-Here is the data for the playtests:
-![Playtest 1-1](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest1.png)
-![Playtest 1-2](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2.png)
-![Playtest 1-3](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest3.png)
+Here is the data for the playtests (image link):
+[![Playtest 1](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest1.png)](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjYOVj0tBycpFoOhGAOvdA1FUOTJUUjlUMFhIU1JSNEpXVkpGN1pTVlhSTi4u&AnalyzerToken=VUDXTcPpzKwCFG20H2DcAJeE8vJzHfWE)
 
 # October 21st, 2020 @ 1:40 PM; Post Playtest Additions.
 One of the takeaways listed above was to make the spawn cover slightly more open so that the flow of the map is not slowed down. This was done in a subtle way by opening up the side cover a bit more, allowing more room for the player to escape spawn, while still keeping spawn safe.
@@ -46,11 +44,10 @@ Here are some images before the addition of the details and after, as well as so
 # October 28th, 2020 @ 4:41 PM; Player Feedback After Second Playtest.
 The main theme of the feedback is making the map slightly smaller, in order to make it easier to find players and navigate. The data also shows that the addition of the spike platforms was unnecessary, as in this playtest, most people did not make use of rocket-jumping. However, the rockets will remain because people still had fun using them. Another piece of feedback was changing the gun in the vault to a more desirable weapon, so the grenade launcher has now been replaced by the lightning gun. The problem of navigating the map has been solved with texturing. Each cover area has a different texture, which will help players identify where they are in the map.
 
-The data from the mentioned playtest:
-![Playtest 2-1](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-1.png)
-![Playtest 2-2](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-2.png)
-![Playtest 2-3](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-3.png)
-![Playtest 2-4](https://github.com/Sebp23/miniature-tribble/blob/main/Images/Playtest2-4.png)
+Some data visualizing how specific aspects that were improved upon have been received in the second playtest:
+![Enjoyment of Map](https://github.com/Sebp23/miniature-tribble/blob/main/Images/EnjoymentGrowth.png)
+![Cover Usefullness](https://github.com/Sebp23/miniature-tribble/blob/main/Images/CoverGrowth.png)
+![Spawn Safety](https://github.com/Sebp23/miniature-tribble/blob/main/Images/SpawnGrowth.png)
 
 # October 28th, 2020 @4:49 PM; Texturing and Lighting.
 Today I finished texturing the map. Below are images of the same object, one in Trenchbroom and the other in-game so you can see how it actually looks when compiled. I wanted to create a dark-themed map, sort of like a spooky vault. I also didn't like the idea of light sources that were invisible, so all lighting is comprised of torches to help keep the map immersive. It makes the map dark, but players should still be able to see the map and each other clearly enough so that it does not impede on gameplay.
